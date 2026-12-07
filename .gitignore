@@ -1,0 +1,27 @@
+# Ignore Terraform working directory.
+.terraform/
+
+# Ignore Terraform state files.
+*.tfstate
+*.tfstate.*
+
+# Ignore Terraform crash logs.
+crash.log
+crash.*.log
+
+# Ignore local Terraform variable files containing sensitive values.
+*.auto.tfvars
+*.auto.tfvars.json
+
+# Ignore local override configurations.
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Ignore sensitive variable files.
+secret.tfvars
+secrets.tfvars
+
+# Ignore operating system files.
+.DS_Store
