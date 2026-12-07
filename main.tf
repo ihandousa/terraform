@@ -1,12 +1,12 @@
 # Deploy the NGINX Ingress Controller module.
-module "nginx_ingress" {
+# module "nginx_ingress" {
 
-  # Specify the local module directory.
-  source = "./modules/nginx-ingress-controller"
+#   # Specify the local module directory.
+#   source = "./modules/nginx-ingress-controller"
 
-  # Pass the namespace to the child module.
-  namespace = var.nginx_namespace
-}
+#   # Pass the namespace to the child module.
+#   namespace = var.nginx_namespace
+# }
 
 # Deploy the ArgoCD module.
 module "argocd" {
