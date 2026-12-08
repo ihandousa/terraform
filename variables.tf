@@ -25,17 +25,17 @@ variable "argocd_namespace" {
 }
 
 # Define the NGINX Ingress Controller namespace.
-# variable "nginx_namespace" {
+variable "nginx_namespace" {
 
-#   # Describe the namespace variable.
-#   description = "Kubernetes namespace for NGINX Ingress Controller."
+  # Describe the namespace variable.
+  description = "Kubernetes namespace for NGINX Ingress Controller."
 
-#   # Namespace must be a string.
-#   type = string
+  # Namespace must be a string.
+  type = string
 
-#   # Default namespace.
-#   default = "ingress-nginx"
-# }
+  # Default namespace.
+  default = "ingress-nginx"
+}
 
 # Define the Harbor namespace.
 variable "harbor_namespace" {

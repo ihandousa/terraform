@@ -5,7 +5,7 @@ kubeconfig_path = "~/.kube/config"
 argocd_namespace = "argocd"
 
 # NGINX Ingress Controller Kubernetes namespace.
-# nginx_namespace = "ingress-nginx"
+nginx_namespace = "ingress-nginx"
 
 # Harbor Kubernetes namespace.
 harbor_namespace = "harbor"
